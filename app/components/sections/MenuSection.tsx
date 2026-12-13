@@ -97,7 +97,7 @@ export default function MenuSection() {
               className={fadeClass('nomihodai')}
             >
               <h4 className="text-2xl font-bold text-foreground mb-4">飲み放題</h4>
-              <p className="text-3xl text-accent font-bold">3,000円</p>
+              <p className="text-3xl text-accent font-bold">3,000円〜</p>
             </div>
           </div>
         </div>
